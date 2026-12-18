@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cirurgia Programada | Dr. Doglas José — Cirurgias da Face</title>
+<meta name="description" content="Você não precisa ter o valor todo hoje para começar a sua cirurgia. Conheça a Cirurgia Programada: pacote fechado, pagamento em até 18x e acompanhamento do início ao fim.">
+<link rel="icon" href="avatar-perfil.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{--creme:#F6F1E7;--papel:#FBF8F1;--preto:#111111;--grafite:#3A362E;--suave:#7A7263;--amarelo:#F2C230}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Archivo',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--preto);background-color:var(--creme);background-image:url('textura-linho.jpg');background-size:420px auto;background-repeat:repeat;display:flex;flex-direction:column;align-items:center;padding:0 18px 34px;position:relative}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(246,241,231,.55) 0%,rgba(246,241,231,.9) 30%,rgba(246,241,231,.95) 100%)}
+  .wrap{position:relative;width:100%;max-width:560px;display:flex;flex-direction:column;align-items:center}
+  .kicker{margin-top:34px;font-size:11px;font-weight:500;letter-spacing:.42em;text-transform:uppercase;color:var(--grafite);text-align:center;padding-left:.42em}
+  h1{margin-top:14px;font-size:42px;font-weight:900;line-height:1.02;text-align:center;letter-spacing:-.015em}
+  h1 .ponto{color:var(--amarelo)}
+  .premissa{margin-top:16px;font-size:16px;line-height:1.6;color:var(--grafite);text-align:center;max-width:460px}
+  .premissa strong{color:var(--preto)}
+  .linha{width:52px;height:1px;background:var(--preto);opacity:.55;margin-top:24px}
+  .passos{width:100%;margin-top:26px;display:flex;flex-direction:column;gap:12px}
+  .passo{display:flex;gap:14px;background:var(--papel);border-radius:3px 12px 4px 10px/10px 4px 12px 3px;padding:14px 16px;box-shadow:0 10px 22px rgba(90,76,50,.13),0 1px 4px rgba(90,76,50,.08)}
+  .passo .n{font-size:22px;font-weight:900;color:var(--preto);flex:0 0 auto;line-height:1}
+  .passo .n span{color:var(--amarelo)}
+  .passo .t{font-weight:800;font-size:15px}
+  .passo .d{font-size:13px;color:var(--grafite);line-height:1.55;margin-top:2px}
+  .section{margin:36px 0 4px;font-size:11px;font-weight:500;letter-spacing:.42em;text-transform:uppercase;color:var(--grafite);text-align:center;padding-left:.42em}
+  .tabela{width:100%;margin-top:16px;background:var(--papel);border-radius:3px 12px 4px 10px/10px 4px 12px 3px;box-shadow:0 10px 22px rgba(90,76,50,.13),0 1px 4px rgba(90,76,50,.08);padding:6px 16px}
+  .linha-proc{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:12px 0;border-bottom:1px solid rgba(17,17,17,.08)}
+  .linha-proc:last-child{border-bottom:none}
+  .linha-proc .nome{font-weight:700;font-size:14px}
+  .linha-proc .nome small{display:block;font-weight:400;color:var(--suave);font-size:11px;margin-top:2px}
+  .linha-proc .valor{text-align:right;flex:0 0 auto}
+  .linha-proc .valor .mes{font-weight:900;font-size:17px}
+  .linha-proc .valor .mes span{color:var(--amarelo)}
+  .linha-proc .valor small{display:block;color:var(--suave);font-size:11px;margin-top:2px}
+  .nota{margin-top:12px;font-size:12px;color:var(--suave);line-height:1.6;text-align:center;max-width:480px}
+  .inclui{width:100%;margin-top:16px;display:flex;flex-direction:column;gap:8px}
+  .inclui .item{display:flex;gap:10px;font-size:14px;color:var(--grafite);line-height:1.5}
+  .inclui .item b{color:var(--preto)}
+  .inclui .ok{color:var(--preto);font-weight:900;flex:0 0 auto}
+  a.cta{display:block;width:100%;text-align:center;text-decoration:none;background:var(--preto);color:#fff;font-weight:800;font-size:16px;padding:17px 20px;border-radius:4px;margin-top:30px;box-shadow:0 12px 24px rgba(17,17,17,.18);transition:transform .12s ease,opacity .12s ease}
+  a.cta .ponto{color:var(--amarelo)}
+  a.cta:hover{opacity:.93;transform:translateY(-1px)}
+  .cta-sub{margin-top:9px;font-size:12px;color:var(--suave);text-align:center}
+  .foto-cartao{margin-top:34px;background:var(--papel);padding:10px 10px 24px;border-radius:3px 14px 4px 12px/12px 4px 14px 3px;box-shadow:0 14px 30px rgba(90,76,50,.16),0 2px 6px rgba(90,76,50,.10);transform:rotate(-1.2deg)}
+  .foto-cartao img{width:120px;height:120px;object-fit:cover;display:block;border-radius:2px}
+  .assinatura{margin-top:16px;text-align:center;font-size:13px;color:var(--grafite);line-height:1.6}
+  .assinatura b{color:var(--preto)}
+  footer{margin-top:26px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--suave);text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">Cirurgias da Face</div>
+  <h1>Cirurgia<br>Programada<span class="ponto">.</span></h1>
+  <p class="premissa">Você não precisa ter o valor todo hoje para começar a sua cirurgia. <strong>Você programa, paga no seu ritmo e opera quando estiver tudo quitado</strong> — com a data reservada e tudo organizado para você.</p>
+
+  <div class="linha"></div>
+
+  <div class="passos">
+    <div class="passo"><div class="n">1<span>.</span></div><div><div class="t">Consulta de avaliação</div><div class="d">Você conversa com o Dr. Doglas, entende o seu caso e sai da consulta sabendo exatamente o valor do seu pacote e as condições. Sem orçamento escondido.</div></div></div>
+    <div class="passo"><div class="n">2<span>.</span></div><div><div class="t">Você escolhe como pagar</div><div class="d">À vista com 5% de desconto, cartão em até 18x, ou o programado: entrada de 20% e o restante em até 18 parcelas mensais, sem juros.</div></div></div>
+    <div class="passo"><div class="n">3<span>.</span></div><div><div class="t">A gente organiza tudo</div><div class="d">Exames, agenda, centro cirúrgico, anestesia e materiais. Você só precisa aparecer no dia. A cirurgia é agendada assim que o valor estiver 100% quitado.</div></div></div>
+    <div class="passo"><div class="n">4<span>.</span></div><div><div class="t">Cirurgia e acompanhamento</div><div class="d">Do pré-operatório até a alta, com as consultas de retorno incluídas no pacote.</div></div></div>
+  </div>
+
+  <div class="section">Cirurgias na modalidade</div>
+
+  <div class="tabela">
+    <div class="linha-proc"><div class="nome">Blefaroplastia<small>pálpebras superiores e inferiores · sedação opcional</small></div></div>
+    <div class="linha-proc"><div class="nome">Rinoplastia<small>nariz</small></div></div>
+    <div class="linha-proc"><div class="nome">Lifting facial<small>rejuvenescimento do rosto</small></div></div>
+    <div class="linha-proc"><div class="nome">Lifting facial completo<small>rosto e pescoço</small></div></div>
+    <div class="linha-proc"><div class="nome">Cervicoplastia<small>pescoço e papada</small></div></div>
+    <div class="linha-proc"><div class="nome">Lifting de sobrancelhas<small>elevação do olhar</small></div></div>
+    <div class="linha-proc"><div class="nome">Lip lifting<small>lábio superior</small></div></div>
+    <div class="linha-proc"><div class="nome">Bichectomia<small>afinamento das bochechas</small></div></div>
+  </div>
+
+  <div class="section">Pague no seu ritmo</div>
+
+  <div class="tabela">
+    <div class="linha-proc"><div class="nome">Programado<small>entrada + parcelas mensais, sem juros</small></div><div class="valor"><span class="mes">até 18x<span> sem juros</span></span><small>cirurgia ao quitar</small></div></div>
+    <div class="linha-proc"><div class="nome">Cartão de crédito<small>para quem quer operar logo</small></div><div class="valor"><span class="mes">até 18x</span><small>cirurgia imediata</small></div></div>
+    <div class="linha-proc"><div class="nome">À vista<small>com desconto</small></div><div class="valor"><span class="mes">5% off</span><small>no pacote fechado</small></div></div>
+    <div class="linha-proc"><div class="nome">Combinação<small>parte programada, parte no cartão</small></div><div class="valor"><span class="mes">do seu jeito</span><small>montado na avaliação</small></div></div>
+  </div>
+  <p class="nota">O valor do seu pacote é individual e fechado na consulta de avaliação, depois de entender o seu caso — como deve ser. Na blefaroplastia, a sedação é opcional: você escolhe.</p>
+
+  <div class="section">O pacote inclui</div>
+  <div class="inclui">
+    <div class="item"><span class="ok">✓</span><div><b>Honorários do cirurgião</b> e da equipe de anestesia, quando houver</div></div>
+    <div class="item"><span class="ok">✓</span><div><b>Centro cirúrgico</b> e materiais do procedimento</div></div>
+    <div class="item"><span class="ok">✓</span><div><b>Consultas de pré e pós-operatório</b> até a alta</div></div>
+    <div class="item"><span class="ok">✓</span><div><b>Curativos</b> do pós-operatório</div></div>
+    <div class="item"><span class="ok">—</span><div>Não inclui exames, medicamentos e eventuais retoques, que são combinados com clareza na avaliação</div></div>
+  </div>
+
+  <a class="cta" href="https://is.gd/uvIx8z">Agende sua avaliação<span class="ponto">.</span></a>
+  <div class="cta-sub">Consulta presencial ou on-line · Balneário Camboriú e São Paulo</div>
+
+  <div class="foto-cartao"><img src="avatar-perfil.jpg" alt="Dr. Doglas José"></div>
+  <p class="assinatura"><b>Dr. Doglas José</b> · Cirurgias da Face<br>Blefaroplastia • Rinoplastia • Injetáveis • Laser de CO₂</p>
+
+  <footer>Dr. Doglas José • CRO/SC 20561</footer>
+</div>
+</body>
+</html>
